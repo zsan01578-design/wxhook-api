@@ -7,6 +7,8 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/ui/assets/style.css">
   <link rel="stylesheet" href="/ui/assets/shell.css">
+  <link rel="stylesheet" href="/ui/assets/inspira.css">
+  <script type="module" src="/ui/assets/inspira.js"></script>
   <script src="/ui/assets/shell.js" defer></script>
   <script src="/ui/assets/http.js" defer></script>
   <script src="/ui/assets/app.js" defer></script>
@@ -19,7 +21,8 @@
       <div><p class="eyebrow">工作空间 / 消息</p><h1>微信消息</h1><p class="subtitle">查看实时消息，选择接收对象并发送文本。</p></div>
     </header>
 
-    <section class="connection" aria-label="服务连接">
+    <section class="connection connection-with-beam" aria-label="服务连接">
+      <div id="inspira-connection" aria-hidden="true"></div>
       <div class="connection-info"><span id="status-dot" class="dot"></span><div><strong id="hook-status">正在检查微信状态…</strong><p id="hook-address">读取服务配置中</p></div></div>
       <div class="connection-actions"><button id="check-status" class="secondary" type="button">检查连接</button><button id="setup-callback" class="secondary" type="button">启用消息接收</button></div>
       <p id="callback-status" class="connection-note" role="status">一键启动会自动启用消息接收，也可点击按钮手动设置。</p>

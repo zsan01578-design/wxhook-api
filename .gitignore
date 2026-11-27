@@ -17,3 +17,5 @@ chatbot.local.yml
 downloads/
 .playwright-cli/
 data/
+frontend/node_modules/
+frontend/.vite/

@@ -62,4 +62,34 @@ Used locally when installed to segment Chinese text for group word frequencies.
 The application includes an offline fallback and does not require this package.
 Chat contents are not sent to a third-party service for this feature.
 
+## Inspira UI BorderBeam
+
+- Project: https://github.com/unovue/inspira-ui
+- Source: https://raw.githubusercontent.com/unovue/inspira-ui/main/app/components/inspira/ui/border-beam/BorderBeam.vue
+- Retrieved: 2026-11-27
+- Local adaptation: `frontend/src/BorderBeam.vue` and `frontend/src/style.css`, bundled into `src/wxhook_api/web/inspira.js` and `inspira.css`.
+- Changes: replaced `cn` with a class array; replaced props/runtime style bindings with fixed external CSS variables for CSP; scoped utilities to the decorative mount; added explicit pseudo-element content without preflight, an eight-second green beam and reduced-motion support.
+
+MIT License
+
+Copyright (c) 2024-2026 rahulv.dev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 Other dependencies retain their respective licenses in their installed packages.
